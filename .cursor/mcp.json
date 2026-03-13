@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "Langfuse Prompts": {
+      "command": "node",
+      "args": ["/Users/punchi/cursor/Openwebui/mcp-servers/langfuse/build/index.js"],
+      "env": {
+        "LANGFUSE_PUBLIC_KEY": "pk-lf-a8d8836b-bc55-421e-bc2f-97decf76b68e",
+        "LANGFUSE_SECRET_KEY": "sk-lf-6f6843e3-fa60-48b9-8d89-0254b660c931",
+        "LANGFUSE_BASEURL": "http://localhost:3100"
+      }
+    },
+    "Open WebUI": {
+      "command": "node",
+      "args": ["/Users/punchi/cursor/Openwebui/mcp-servers/openwebui/index.js"],
+      "env": {
+        "OPENWEBUI_BASE_URL": "http://localhost:3000",
+        "OPENWEBUI_API_KEY": "sk-a9a69b63a1c04c9890e04dfefbb05ea7"
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Cursor (optional: remove .cursor to commit rules)
+# .cursor/
+
+# Logs and temp
+*.log
+*.tmp
+.cache/
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Docker local data (not the compose files)
+# docker volumes are external
+
+# Langfuse/Node (if any build artifacts)
+langfuse/node_modules/
+langfuse/.next/
+mcp-servers/**/node_modules/
